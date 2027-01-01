@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portfolio</title>
+    <meta name="description" content="Portfolio" />
+    <meta name="theme-color" content="#0c0c0e" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <style>html{background:#0c0c0e}html[data-theme=light]{background:#e9e6e1}</style>
+    <script>try{const t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch{}</script>
+  </head>
+  <body>
+    <canvas id="gl" aria-hidden="true"></canvas>
+    <div id="app"></div>
+    <noscript>This portfolio needs JavaScript to run.</noscript>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
